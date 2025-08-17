@@ -1,0 +1,23 @@
+ID: 27
+Ad: 
+Soyad: 
+Müşteri Türü: SIRADAN
+Hesap: 
+Son Satın Alma Tarihi: 26.11.2023
+Acenta: YOK
+Depozit: 
+Doğum Tarihi: 26.11.2023
+Telefon: 
+E-posta: 
+Adres Daire: 
+Adres Mahalle: 
+Adres İlçe: Seferihisar
+Adres Şehir: İzmir
+Adres Bölge: Ege
+Adres Ülke: Türkiye
+Notlar: 
+Kayıt Tarihi: 30.1.2024 02:03:26
+Aktif: False
+Cinsiyet: ?
+
+--------------------------------
